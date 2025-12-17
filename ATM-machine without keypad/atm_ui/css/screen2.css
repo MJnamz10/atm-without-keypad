@@ -1,0 +1,138 @@
+html, body {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    width: 100%;
+    overflow: hidden; /* hides scrolling */
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    justify-content: center; /* vertical centering */
+    align-items: center;     /* horizontal centering */
+    background-color: #38363B;
+}
+
+/* ---------- HEADERS ---------- */
+
+h1 {
+    color: white;
+    font-family: 'Inter', sans-serif;
+    font-size: 60px;
+    font-weight: 800;
+}
+
+.h1-position {
+    position: absolute;
+    top: 20px;
+    left: 60px;
+}
+
+.S-color {
+    font-family: 'Inter', sans-serif;
+    font-size: 60px;
+    font-weight: 800;
+    color: #C8AA7F;
+}
+
+/* h2 - Pin Entry */
+.h2-position {
+    position: absolute;
+    top: 100px;
+    left: 50%;
+    transform: translateX(-50%);
+    text-align: center;
+    color: white;
+    font-family: 'Inter', sans-serif;
+    font-weight: 550;
+    font-size: 80px;
+}
+
+/* h3 - Please enter your 4-digit PIN */
+.h3-position {
+    position: absolute;
+    top: 210px;
+    left: 50%;
+    transform: translateX(-50%);
+    text-align: center;
+    color: #C8AA7F;
+    font-family: Arial, sans-serif;
+    font-weight: 700;
+    font-size: 50px;
+}
+
+/* h4 - Waiting for Pin */
+.h4-position {
+    position: absolute;
+    top: 700px;
+    left: 50%;
+    transform: translateX(-50%);
+    text-align: center;
+    color: white;
+    font-family: 'Inter', sans-serif;
+    font-weight: 800;
+    font-size: 25px;
+    font-style: italic;
+}
+
+/* ---------- PARAGRAPHS ---------- */
+
+p {
+    font-size: 25px;
+    font-family: 'Inter', sans-serif;
+    color: white;
+    font-style: italic;
+    font-weight: 50;
+}
+
+/* p1 - instructions */
+.p1-position {
+    position: absolute;
+    top: 500px;
+    left: 50%;
+    transform: translateX(-50%);
+    text-align: justify;
+    width: 700px; /* block width for justification */
+}
+
+/* p2 - keep PIN private */
+.p2 {
+    position: absolute;
+    top: 600px;
+    left: 50%;
+    transform: translateX(-50%);
+    text-align: center;
+    width: 700px;
+    font-weight: 800;
+    
+}
+
+/* Highlight words */
+.clear, .enter, .cancel {
+    font-weight: 700;
+}
+
+/* ---------- PIN BOXES ---------- */
+
+.pin-container {
+    position: absolute;
+    display: flex;
+    gap: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    top: 350px; /* adjust vertical position if needed */
+}
+
+.pin-box {
+    width: 150px;
+    height: 150px;
+    text-align: center;
+    font-size: 50px;
+    border: 2px solid #fff;
+    border-radius: 15px;
+    background-color: #D9D9D9;
+    color: black;
+    outline: none;
+    font-weight: 800;
+}

@@ -1,0 +1,103 @@
+html, body {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    width: 100%;
+    overflow: hidden;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    justify-content: center; 
+    align-items: center;     
+    background-color: #38363B;
+}
+h1 {
+    color: white;
+    font-family: 'Inter', sans-serif;
+    font-size: 40px;
+    font-weight: 800;
+}
+.h1-position{
+    position: absolute;
+    top: 20px;
+    left: 60px;
+    
+}
+.S-color{
+    font-family: 'Inter', sans-serif;
+    font-size: 40px;
+    font-weight: 800;
+    color: #C8AA7F;
+}
+h2 {
+    color: white;
+    font-family: 'Inter', sans-serif;
+    font-weight: 550;
+    font-size: 50px;
+    text-align: center;
+}
+.h2-position{
+    position: absolute;
+    top: 150px;
+    left: auto;  
+}
+h3 {
+    color: #C8AA7F;;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    font-weight: 700;
+    font-size: 25px;
+}
+.h3-position{
+    position: absolute;
+    top: 250px;
+    left: auto; 
+    text-align: center; 
+}
+h4 {
+    color: white;;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    font-weight: 700;
+    font-size: 25px;
+}
+.h4-position{
+    position: absolute;
+    top: 450px;
+    left: auto; 
+    text-align: center; 
+}
+.check {
+    color: white;
+    font-size: 50px;
+    font-family: 'Inter', sans-serif;
+}
+.menu{
+    position: absolute;
+    display: grid;
+    grid-template-columns: repeat(2, 100px);
+    column-gap: 170px;
+    justify-content: center;
+    margin-top: 400px;
+    margin-right: 100px;
+}
+.menu-button{
+    width: 200px;
+    height: 70px;
+    font-size: 25px;
+    font-style: 'Inter', sans-serif;
+    border: none;
+    border-radius: 10px;
+    background-color: #D9D9D9;
+    color: black;
+    cursor: pointer;
+    transition: 0.2s;
+    font-weight: 650;
+    justify-content: center;
+}
+.menu-button:hover{
+    background-color: gray;
+    color: black;
+}

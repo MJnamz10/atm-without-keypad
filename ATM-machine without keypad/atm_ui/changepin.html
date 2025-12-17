@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en"> 
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NanoCash - Pin Entry</title>
+    <link rel="stylesheet" href="css\changepin.css">
+  </head>
+  <body>
+    <h1 class="h1-position">NanoCa<span class="S-color">s</span>h</h1>
+    <h3 class="h3-position">Please enter your new <br>
+      4-digit PIN.</h3>
+    <p class="p1-position">Use the number keys below to type your new PIN —
+      each digit will show as '*' for security.
+    <p class="p2">Press <span class="symbol-color">"A"</span> to correct, <span class="symbol-color">"#"</span> to confirm,
+    or <span class="symbol-color">"*"</span> to go back to Main Menu.</p2>
+      
+    <!-- Use type="text" instead of password -->
+  <div class="pin-container">
+    <input type="text" maxlength="1" class="pin-box" />
+    <input type="text" maxlength="1" class="pin-box" />
+    <input type="text" maxlength="1" class="pin-box" />
+    <input type="text" maxlength="1" class="pin-box" />
+  </div>
+
+
+        <p id="errorMsg" class="error"></p>
+
+    <!-- External JS -->
+    <script src="js\changepin.js"></script>
+    </div>
+  </body>
+</html>

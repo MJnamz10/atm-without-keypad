@@ -1,0 +1,99 @@
+html, body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  width: 100%;
+  overflow: hidden; /* hides scrolling */
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  justify-content: center; /* center vertically */
+  align-items: center;     /* center horizontally */
+  background-color: #38363B; /* optional */
+}
+
+h1 {
+  color: white;
+  font-family: 'Inter', sans-serif;
+  font-size: 90px;
+  font-weight: 800;
+}
+.h1-position{
+  position: absolute;
+  top: 100px;
+  left: 710px;
+    
+}
+.S-color{
+    font-family: 'Inter', sans-serif;
+    font-size: 90px;
+    font-weight: 800;
+    color: #C8AA7F;
+}
+.money-image{
+  width: 850px;
+  height: auto;
+ position: absolute;
+  bottom: auto;
+  right: 700px;
+}
+.money-image2{
+  width: 170px;
+  height: auto;
+  position: absolute;
+  top: 580px;
+  left: 0px;
+}
+.money-image3{
+  width: 240px;
+  height: auto;
+  position: absolute;
+  top: 645px;
+  left: 280px;
+}
+
+h2 {
+  color: white;
+  font-family: 'Inter', sans-serif;
+  font-weight: 200;
+  font-size: 50px;
+}
+.h2-position{
+  position: absolute;
+  top: 270px;
+  left: 680px;  
+}
+
+h3 {
+  color: #C8AA7F;;
+  font-family: Arial, sans-serif;
+  text-align: center;
+  font-weight: 700;
+  font-size: 30px;
+}
+.h3-position{
+  position: absolute;
+  top: 500px;
+  left: 740px; 
+}
+.Machine-word{
+  position: absolute;
+  top: 55px;
+  left: 5px;  
+}
+h4 {
+  color: white;
+  font-family: 'Inter', sans-serif;
+  font-weight: 100;
+  font-size: 30px; 
+  text-align: center;
+  font-style: italic;
+}
+.h4-position {
+  position: absolute;
+  top: 600px;
+  left: 830px;  
+}
+

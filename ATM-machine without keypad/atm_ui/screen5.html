@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en"> 
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NanoCash</title>
+    <link rel="stylesheet" href="css\screen5.css">
+    <link rel="stylesheet" href="css\confirmwithdraw.css">
+
+  </head>
+  <body>
+    <h1 class="h1-position">NanoCa<span class="S-color">s</span>h</h1>
+    <h2 class="h2-position">Cash Withdrawal</h2>
+    <h3 class="h3-position">Enter Withdrawal Amount</h3>
+    <p class="p1-position">Use the keypad beside to enter the amount
+    you wish to withdraw. Minimum ₱1000,
+    maximum ₱10,000 with only multiples of ₱1000
+    allowed.</p1>
+    <p class="p2">Press <span class="symbol-color">"A"</span> to correct, <span class="symbol-color">"#"</span> to confirm,
+    or <span class="symbol-color">"*"</span> to go back to Main Menu.</p2>
+
+<div class="amount-container">
+     <span class="prefix">PHP</span>
+    <input 
+    type="text" 
+    class="amount-box" 
+    placeholder="0.00" 
+    oninput="this.value = this.value.replace(/[^0-9.]/g, '');"
+  />
+</div>
+
+<div id="confirmModal" class="popup-modal">
+  <div class="popup-content">
+    <h2 class="text1">Confirmation</h2>
+    <p id="confirmAmount" class="popup-text"></p>
+    <div class="confirm-buttons">
+      <button class="buttons" id="confirmBtn">YES</button>
+      <button class="buttons" id="cancelModalBtn">NO</button>
+    </div>
+  </div>
+</div>
+
+ <script type="module" src="js/screen5.js"></script>
+  
+</body>
+</html>

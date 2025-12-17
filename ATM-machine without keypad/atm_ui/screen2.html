@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en"> 
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NanoCash - Pin Entry</title>
+    <link rel="stylesheet" href="css\screen2.css">
+  </head>
+  <body>
+    <h1 class="h1-position">NanoCa<span class="S-color">s</span>h</h1>
+    <h2 class="h2-position">Pin Entry</h2>
+    <h3 class="h3-position">Please enter your 4-digit PIN.</h3>
+    <h4 class="h4-position">Waiting for Pin...</h4>
+    <p class="p1-position">Use the number keys below to type your PIN — each digit will show as '*' for security. Press <span class="clear">CLEAR</span> to
+      re-enter, <span class="enter">ENTER</span> to confirm, or <span class="cancel">CANCEL</span> to go back
+      to the Welcome Screen.<br></p1> 
+    <p class="p2">Keep your PIN private and make sure no one is watching as you type.</p2>
+
+    <!-- PIN boxes -->
+    <div class="pin-container">
+      <input type="text" maxlength="1" class="pin-box" />
+      <input type="text" maxlength="1" class="pin-box" />
+      <input type="text" maxlength="1" class="pin-box" />
+      <input type="text" maxlength="1" class="pin-box" />
+    </div>
+
+   
+
+    <p id="errorMsg" class="error"></p>
+
+    <!-- External JS -->
+    <script src="js/screen2.js"></script>
+  </body>
+</html>
